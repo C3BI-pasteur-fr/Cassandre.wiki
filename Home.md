@@ -25,7 +25,7 @@ OpenOffice. Cassandre will always assume that the first line of your
 file contains your headers and the first column contains your row
 identifiers.
 
-[[images/ExcelExample.png|alt=Example of a basic spreadsheet]]
+[[images/ExcelExample.png|alt=Example of a basic data spreadsheet]]
 
 In most uses cases, headers would be experiment names and row
 identifiers would be gene names. For this reason we will refer to them
@@ -37,7 +37,7 @@ One of the most important feature is that you can also add metadata for
 the genes and experiments. It’s nothing more than another table
 describing each gene or experiment per line.
 
-[[images/AnnotationsExample.png]]
+[[images/AnnotationsExample.png|alt=Example of an annotation spreadsheet]]
 
 In Cassandre, metadata for the genes will be called “Annotations” and
 those for the experiments will be simply called “Metadata” (how fancy).
@@ -48,7 +48,7 @@ dataset and its metadata, so pay attention to spelling !
 
 Here is a fancy figure to sum up :
 
-[[images/DataStructure.png]]
+[[images/DataStructure.png|alt=Schema of the Cassandre main data structure]]
 
 Don’t forget that annotations and metadata are totally optional.
 
@@ -62,7 +62,7 @@ The “Datasets” tab will lead you to the section designed to manage
 everything about (spoiler alert) datasets. If you are using Cassandre
 for the first time, the page may indicates there is no data in it.
 
-[[images/DatasetsPage.png]]
+[[images/DatasetsPage.png|alt=The Datasets tab]]
 
 ### Add a new dataset
 
@@ -73,7 +73,7 @@ description to help you remember what it is later. Here we choose to
 upload a TSV file called rpl.txt, rename it in just rpl and add a short
 description.
 
-[[images/AddSet.png]]
+[[images/AddSet.png|alt=The form to add a new dataset]]
 
 Then you have three buttons to handle your file:
 
@@ -94,7 +94,7 @@ appear and the dataset will be shown in the list above.
 The “Datasets” list allows you to do everything you need with your
 datasets.
 
-[[images/SetUploaded.png]]
+[[images/SetUploaded.png|alt=When a new dataset is uploaded]]
 
 Let’s make a list of all the buttons, fields and components you can
 interact with in order to manipulate your datasets the way you want:
@@ -131,7 +131,7 @@ number of sets and the total number of different genes and experiments
 in those sets. It also indicates how much of sets, genes and experiments
 are currently selected based on what is checked in the datasets list.
 
-[[images/StatsPanel.png]]
+[[images/StatsPanel.png|alt=The statistics information panel]]
 
 Explore data
 ------------
@@ -144,7 +144,7 @@ The tab “Search experiments” will show you a single search bar that do
 everything. Start to type an experiment name and a list of experiment
 matching what you are typing will appear.
 
-[[images/SearchExperiments.png]]
+[[images/SearchExperiments.png|alt=The experiments tab]]
 
 The list you obtain this way, is actually the experiments (the headers)
 of the dataset you just uploaded, filtered by the criteria you entered
@@ -162,7 +162,7 @@ store the list of experiments of the side menu. The name of the list
 will be the criteria you entered in the search bar. If you click on it,
 you will retrieve the experiments you selected.
 
-[[images/ExpListSelected.png]]
+[[images/ExpListSelected.png|alt=When a list of experiments is selected]]
 
 As you can see, you actually select **groups of experiments** with this
 research. This is designed to allow you to create “thematic” groups of
@@ -200,7 +200,7 @@ the datasets.
 Try to select some genes and some experiments of the list you made
 previously. Then click on the “raw results” button.
 
-[[images/Results.png]]
+[[images/Results.png|alt=Example of raw results]]
 
 You can see a display table containing the part of your dataset
 corresponding to the genes and experiments you selected. Yeay.
@@ -215,7 +215,7 @@ Now let’s talk about the results table.
 
 When you want to display just raw data, you get this table :
 
-[[images/RawResultsExample.png]]
+[[images/RawResultsExample.png|alt=Example of raw results]]
 
 There are few things you can do here :
 
@@ -234,7 +234,7 @@ There are few things you can do here :
 -   **Erase the table** to just remove the results from your screen.
     Only the table is erased, data are **NOT** deleted from Cassandre.
 
-[[images/FilteredResults.png]]
+[[images/FilteredResults.png|alt=Example of filtered results]]
 
 Annotations
 -----------
@@ -247,12 +247,12 @@ necessarily all of them or in the same order.
 
 ### Add annotations
 
-[[images/AnnotationsExample.png]]
+[[images/AnnotationsExample.png|alt=Example of an annotation spreadsheet]]
 
 To add a new set of annotations for your genes, go to Annotations tab. A
 small form allows you to choose your file and does the usual actions:
 
-[[images/AddAnnotations.png]]
+[[images/AddAnnotations.png|alt=The annotations tab]]
 
 -   **Send** will send the file to the Cassandre database if everything
     is OK. Otherwise, an error message may appear.
@@ -269,7 +269,7 @@ appear. \
 If a gene name correspond to a line in the annotations, it will be shown
 in a little panel.
 
-[[images/AnnotationsAdded.png]]
+[[images/AnnotationsAdded.png|alt=When there is annotations for the genes]]
 
 ### Delete Annotations
 
@@ -277,7 +277,7 @@ If you want to remove all the annotations from your database just click
 on the delete button. A message will ask you to confirm before deleting
 everything.
 
-[[images/DeleteAnnotations.png]]
+[[images/DeleteAnnotations.png|alt=When annotations are deleted]]
 
 Metadata
 --------
