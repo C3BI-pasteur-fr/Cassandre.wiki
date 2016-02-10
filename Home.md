@@ -25,8 +25,7 @@ OpenOffice. Cassandre will always assume that the first line of your
 file contains your headers and the first column contains your row
 identifiers.
 
-p=. {{thumbnail(DOC\_ExcelExample.png, size=300, title=Spreadsheet
-example)}}
+[[images/ExcelExample.png]]
 
 In most uses cases, headers would be experiment names and row
 identifiers would be gene names. For this reason we will refer to them
