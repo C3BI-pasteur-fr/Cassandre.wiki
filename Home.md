@@ -82,7 +82,7 @@ Then you have three buttons to handle your file:
 -   **Display** will display the content of the file, allowing you to
     check it if you want to. Note that this only displays the content in
     the browser, the file is **NOT** sent and stored. For more
-    information about the display table, see [the section about the results table.](#Results table)
+    information about the display table, see [the section about the results table.](#Results-table)
 -   **Reset** will erase the form properly.
 
 After sending the file, if everything went well, a success message will
