@@ -8,7 +8,7 @@ Copyright &copy; 2007 Free Software Foundation, Inc. &lt;<http://fsf.org/>&gt;
 Everyone is permitted to copy and distribute verbatim copies of this license
 document, but changing it is not allowed.
 
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/GPLv3_Logo.svg/500px-GPLv3_Logo.svg.png|alt=Logo of the GPL License]]
+[[images/gpl-v3-logo.png|alt=Logo of the GPL License]]
 
 ## Preamble
 
