@@ -82,8 +82,7 @@ Then you have three buttons to handle your file:
 -   **Display** will display the content of the file, allowing you to
     check it if you want to. Note that this only displays the content in
     the browser, the file is **NOT** sent and stored. For more
-    information about the display table, check this chapter:
-    [[*Documentation*\#Results-table|Results table]]
+    information about the display table, see [the section about the results table.](#Results table)
 -   **Reset** will erase the form properly.
 
 After sending the file, if everything went well, a success message will
@@ -110,9 +109,8 @@ interact with in order to manipulate your datasets the way you want:
     in the search sections. Unchecked datasets will be ignored when
     searching for data. This way you can decide which data you’re
     interested into without hiding or removing a dataset completely. You
-    can click on the entire line to check a set, not only on the check
-    box. For further about the role of this selection, see the chapter
-    below: [[*Documentation*\#Search-experiments|Search experiments]]
+    can click on the entire line to select a set, not only on the check
+    box. For further information about the role of this selection, see [the section about the experiments search.](#Search Experiments)
 -   **Name** correspond to the name of the dataset.
 -   **The description** you provided before the upload can be seen if
     you leave your cursor on the dataset line for a second.
@@ -190,7 +188,7 @@ the datasets.
 
 -   **The filter bar** can filter the list in order to help you find
     what you want. It will filter on the genes names **AND** the content
-    of the [[*Documentation*\#Annotations|annotations]] if you have any.
+    of the [Annotations](#Annotations) if you have any.
 -   **The ‘select all’ button** is used to select or deselect every gene
     of the current list
 -   **The ‘show selection’ button** shows you the current list of genes
@@ -259,8 +257,7 @@ small form allows you to choose your file and does the usual actions:
 -   **Display** will display the content of the file, allowing you to
     check it if you want to. Note that this only displays the content in
     the browser, the file is **NOT** sent and stored. For more
-    information about the display table, check this chapter:
-    [[*Documentation*\#Results-table|Results table]]
+    information about the display table, see [the section about the results table.](#Results table)
 -   **Reset** will erase the form properly.
 
 Once the annotations are uploaded, you will see them in the gene list on
