@@ -46,7 +46,7 @@ To add a new set of data, go to the “Add a new set” section. The little form
 Then you have three buttons to handle your file:
 
 -   **Send** will send the file to the Cassandre database if everything is OK. Otherwise, an error message may appear.
--   **Display** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](#Results-table)
+-   **Display** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](#results-table)
 -   **Reset** will erase the form properly.
 
 After sending the file, if everything went well, a success message will appear and the dataset will be shown in the list above.
@@ -61,7 +61,7 @@ Let’s make a list of all the buttons, fields and components you can interact w
 
 -   **The Show all button** shows all the datasets that have been previously hidden and the buttons to do or undo it. This is useful to lighten the list when you are no longer interested in a dataset but don’t want to remove it completely.
 -   **The filter bar** allows you to filter the list by entering a dataset name or posted date, even incomplete, in order to reduce the list when there is too many sets.
--   **The check boxes** are used to select a dataset to explore it later in the search sections. Unchecked datasets will be ignored when searching for data. This way you can decide which data you’re interested into without hiding or removing a dataset completely. You can click on the entire line to select a set, not only on the check box. For further information about the role of this selection, see [the section about the experiments search.](#Search%20Experiments)
+-   **The check boxes** are used to select a dataset to explore it later in the search sections. Unchecked datasets will be ignored when searching for data. This way you can decide which data you’re interested into without hiding or removing a dataset completely. You can click on the entire line to select a set, not only on the check box. For further information about the role of this selection, see [the section about the experiments search.](#search-experiments)
 -   **Name** correspond to the name of the dataset.
 -   **The description** you provided before the upload can be seen if you leave your cursor on the dataset line for a second.
 -   **Posted date** is the date of insertion of this dataset into Cassandre. This is generated automatically and cannot be changed.
@@ -107,7 +107,7 @@ Another list that appeared after you uploaded your dataset is the genes list. It
 
 **Concerning the genes list :**
 
--   **The filter bar** can filter the list in order to help you find what you want. It will filter on the genes names **AND** the content of the [Annotations](#Annotations) if you have any.
+-   **The filter bar** can filter the list in order to help you find what you want. It will filter on the genes names **AND** the content of the [Annotations](#annotations) if you have any.
 -   **The ‘select all’ button** is used to select or deselect every gene of the current list
 -   **The ‘show selection’ button** shows you the current list of genes you selected, so can deselect easily any of them.
 
@@ -152,7 +152,7 @@ To add a new set of annotations for your genes, go to Annotations tab. A small f
 [[images/AddAnnotations.png|alt=The annotations tab]]
 
 -   **Send** will send the file to the Cassandre database if everything is OK. Otherwise, an error message may appear.
--   **Display** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](#Results%20table)
+-   **Display** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](#results-table)
 -   **Reset** will erase the form properly.
 
 Once the annotations are uploaded, you will see them in the gene list on the side menu. Leave your cursor on a gene for a second to make it appear.
