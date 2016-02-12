@@ -11,3 +11,4 @@
     * [Add annotations](https://github.com/C3BI-pasteur-fr/Cassandre/wiki#add-annotations)
     * [Delete Annotations](https://github.com/C3BI-pasteur-fr/Cassandre/wiki#delete-annotations)
 * [Metadata](https://github.com/C3BI-pasteur-fr/Cassandre/wiki#metadata)
+* [Which license is used ?](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/License)
