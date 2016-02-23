@@ -1,6 +1,3 @@
-Datasets
---------
-
 The first thing to do when you start Cassandre is to fill it with data. The “Datasets” tab will lead you to the section designed to manage everything about (spoiler alert) datasets. If you are using Cassandre for the first time, the page may indicates there is no data in it.
 
 [[images/DatasetsPage.png|alt=The Datasets tab]]
