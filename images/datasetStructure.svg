@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="1052.3622"
+   height="744.09448"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.4 r9939"
+   sodipodi:docname="datasetStructure.svg"
+   inkscape:export-filename="/home/simon/Projects/cassandre/wiki/images/datasetStructure.png"
+   inkscape:export-xdpi="100"
+   inkscape:export-ydpi="100">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.0388466"
+     inkscape:cx="526.18109"
+     inkscape:cy="372.04724"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1024"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-308.2677)">
+    <g
+       id="g4254"
+       transform="translate(0,-40)">
+      <path
+         inkscape:connector-curvature="0"
+         id="rect863"
+         style="fill:none;stroke:#000000;stroke-width:3.125;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-dasharray:none"
+         d="m 522.99617,704.14932 c -9.39715,0 -16.96248,6.99981 -16.96248,15.71027 v 263.69165 c 0,8.71046 7.56533,15.71019 16.96248,15.71019 h 396.44051 c 9.40482,0 16.96253,-6.99973 16.96253,-15.71019 V 719.85959 c 0,-8.71046 -7.55771,-15.71027 -16.96253,-15.71027 H 522.99617 z" />
+      <g
+         transform="matrix(1,0,0,0.90630081,460.27527,208.10752)"
+         id="g4042">
+        <path
+           d="M 111.15986,548.23454 V 871.30943"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           id="path869"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3993"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           d="M 172.58843,548.23454 V 871.30943" />
+        <path
+           d="M 234.01701,548.23454 V 871.30943"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           id="path3995"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3997"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           d="M 295.44558,548.23454 V 871.30943" />
+        <path
+           d="M 356.87417,548.23454 V 871.30943"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           id="path3999"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4001"
+           style="fill:none;stroke:#000000;stroke-width:2.62610412"
+           d="M 418.30276,548.23454 V 871.30943" />
+      </g>
+      <g
+         transform="matrix(0.76938375,0,0,0.90630081,470.8335,217.17053)"
+         id="g4027">
+        <path
+           d="M 47.032698,602.24955 H 603.85668"
+           style="fill:none;stroke:#000000;stroke-width:2.993922"
+           id="path865"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4019"
+           style="fill:none;stroke:#000000;stroke-width:2.993922"
+           d="M 47.032698,654.74955 H 603.85668" />
+        <path
+           d="M 47.032698,707.24955 H 603.85668"
+           style="fill:none;stroke:#000000;stroke-width:2.993922"
+           id="path4021"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4023"
+           style="fill:none;stroke:#000000;stroke-width:2.993922"
+           d="M 47.032698,759.74955 H 603.85668" />
+        <path
+           d="M 47.032698,812.24956 H 603.85668"
+           style="fill:none;stroke:#000000;stroke-width:2.993922"
+           id="path4025"
+           inkscape:connector-curvature="0" />
+      </g>
+      <path
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+         d="m 571.73118,733.77127 0,-27.91557 29.84078,0 29.84079,0 0,27.91557 0,27.91558 -29.84079,0 -29.84078,0 0,-27.91558 z"
+         id="path4202"
+         inkscape:connector-curvature="0" />
+      <path
+         transform="translate(0,308.2677)"
+         inkscape:connector-curvature="0"
+         id="path4210"
+         d="m 634.06808,425.50357 0,-27.91557 29.35949,0 29.35948,0 0,27.91557 0,27.91558 -29.35948,0 -29.35949,0 0,-27.91558 z"
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+      <path
+         transform="translate(0,308.2677)"
+         inkscape:connector-curvature="0"
+         id="path4212"
+         d="m 695.67487,425.50357 0,-27.91557 29.35949,0 29.35948,0 0,27.91557 0,27.91558 -29.35948,0 -29.35949,0 0,-27.91558 z"
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+      <path
+         transform="translate(0,308.2677)"
+         inkscape:connector-curvature="0"
+         id="path4214"
+         d="m 757.28166,425.50357 0,-27.91557 29.11883,0 29.11884,0 0,27.91557 0,27.91558 -29.11884,0 -29.11883,0 0,-27.91558 z"
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+      <path
+         transform="translate(0,308.2677)"
+         inkscape:connector-curvature="0"
+         id="path4216"
+         d="m 818.40714,425.50357 0,-27.91557 29.35949,0 29.35948,0 0,27.91557 0,27.91558 -29.35948,0 -29.35949,0 0,-27.91558 z"
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+      <path
+         transform="translate(0,308.2677)"
+         inkscape:connector-curvature="0"
+         id="path4218"
+         d="m 880.01393,425.50357 0,-27.91557 20.19104,0 c 12.80864,0 21.12358,0.19344 22.74157,0.52908 4.76988,0.98947 8.57316,3.99792 10.5877,8.37502 1.09751,2.38462 1.10896,2.60904 1.25825,24.66678 l 0.15068,22.26027 -27.46462,0 -27.46462,0 0,-27.91558 z"
+         style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+    </g>
+    <g
+       id="g4159"
+       transform="translate(0,2)">
+      <path
+         d="m 585.60896,400.25948 c -7.86278,0 -14.19284,4.9608 -14.19284,11.13394 v 186.87954 c 0,6.17314 6.33006,11.13388 14.19284,11.13388 h 331.70955 c 7.8692,0 14.19289,-4.96074 14.19289,-11.13388 V 411.39342 c 0,-6.17314 -6.32369,-11.13394 -14.19289,-11.13394 H 585.60896 z"
+         style="fill:none;stroke:#000000;stroke-width:3.125;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-dasharray:none"
+         id="path4068"
+         inkscape:connector-curvature="0" />
+      <g
+         id="g4152">
+        <path
+           d="M 627.97588,401.68204 V 608.21661"
+           style="fill:none;stroke:#000000;stroke-width:2.50004673"
+           id="path4074"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4076"
+           style="fill:none;stroke:#000000;stroke-width:2.50004673"
+           d="M 689.40446,401.68204 V 608.21661" />
+        <path
+           d="M 750.83303,401.68204 V 608.21661"
+           style="fill:none;stroke:#000000;stroke-width:2.50004673"
+           id="path4078"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4080"
+           style="fill:none;stroke:#000000;stroke-width:2.50004673"
+           d="M 812.26162,401.68204 V 608.21661" />
+        <path
+           d="M 873.69021,401.68204 V 608.21661"
+           style="fill:none;stroke:#000000;stroke-width:2.50004673"
+           id="path4082"
+           inkscape:connector-curvature="0" />
+      </g>
+      <g
+         transform="matrix(0.83692646,0,0,1,153.62467,-48)"
+         id="g4115">
+        <path
+           inkscape:connector-curvature="0"
+           id="path4090"
+           style="fill:none;stroke:#000000;stroke-width:2.73277903"
+           d="M 500.13187,501.70792 H 928.5432" />
+        <path
+           d="M 500.13187,554.20792 H 928.5432"
+           style="fill:none;stroke:#000000;stroke-width:2.73277903"
+           id="path4092"
+           inkscape:connector-curvature="0" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path4094"
+           style="fill:none;stroke:#000000;stroke-width:2.73277903"
+           d="M 500.13187,606.70793 H 928.5432" />
+      </g>
+    </g>
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 580.5169,608.73279 c -2.81197,-1.00862 -5.36444,-2.99595 -6.48839,-5.0518 -0.76082,-1.39165 -0.85972,-3.55343 -0.99,-21.6405 l -0.14475,-20.0944 26.73674,0 26.73674,0 0,23.8245 0,23.8245 -21.77897,-0.02 c -19.29168,-0.0177 -22.04076,-0.11392 -24.07137,-0.84228 l 0,0 z"
+       id="path4220"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 629.25505,585.77059 0,-23.8245 29.35949,0 29.35948,0 0,23.8245 0,23.8245 -29.35948,0 -29.35949,0 0,-23.8245 z"
+       id="path4222"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 690.86184,585.77059 0,-23.8245 29.35949,0 29.35948,0 0,23.8245 0,23.8245 -29.35948,0 -29.35949,0 0,-23.8245 z"
+       id="path4224"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 752.46863,585.77059 0,-23.8245 29.11883,0 29.11884,0 0,23.8245 0,23.8245 -29.11884,0 -29.11883,0 0,-23.8245 z"
+       id="path4226"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 813.59411,585.77059 0,-23.8245 29.35949,0 29.35948,0 0,23.8245 0,23.8245 -29.35948,0 -29.35949,0 0,-23.8245 z"
+       id="path4228"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none"
+       d="m 875.2009,585.78812 0,-23.84203 27.20848,0 27.20847,0 -0.13518,20.61371 -0.13518,20.61371 -1.35343,1.7739 c -0.74438,0.97564 -2.47707,2.36635 -3.85042,3.09046 l -2.497,1.31657 -23.22287,0.13786 -23.22287,0.13786 0,-23.84204 z"
+       id="path4230"
+       inkscape:connector-curvature="0" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot4232"
+       style="font-size:40px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Italic"
+       transform="translate(90,316.2677)"><flowRegion
+         id="flowRegion4234"><rect
+           id="rect4236"
+           width="362.11392"
+           height="74.873177"
+           x="564.95215"
+           y="6.2533288"
+           style="font-size:40px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Italic" /></flowRegion><flowPara
+         id="flowPara3075">Metadata</flowPara></flowRoot>    <flowRoot
+       transform="translate(80,970.2677)"
+       style="font-size:40px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Italic"
+       id="flowRoot4310"
+       xml:space="preserve"><flowRegion
+         id="flowRegion4312"><rect
+           style="font-size:40px;font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Italic"
+           y="6.2533288"
+           x="564.95215"
+           height="74.873177"
+           width="362.11392"
+           id="rect4314" /></flowRegion><flowPara
+         id="flowPara3077">Main data</flowPara></flowRoot>    <flowRoot
+       transform="matrix(1.6268448,0,0,1.6268448,-870.4971,337.65451)"
+       style="font-size:40px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu"
+       id="flowRoot4340"
+       xml:space="preserve"><flowRegion
+         id="flowRegion4342"><rect
+           style="font-size:40px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu"
+           y="6.2533288"
+           x="564.95215"
+           height="74.873177"
+           width="362.11392"
+           id="rect4344" /></flowRegion><flowPara
+         id="flowPara4348">Dataset</flowPara></flowRoot>    <path
+       inkscape:connector-curvature="0"
+       id="path4338"
+       d="m 200.53684,986.0596 0,-19.35312 23.84927,0 23.84926,0 0,19.35312 0,19.3531 -23.84926,0 -23.84927,0 0,-19.3531 z"
+       style="fill:#044e96;fill-opacity:1;stroke:#044e96;stroke-width:3.125;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:0.30000001;stroke-opacity:0;stroke-dasharray:none" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot4350"
+       style="font-size:40px;font-style:italic;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light Italic"
+       transform="matrix(0.63756639,0,0,0.63756639,42.24033,801.76328)"><flowRegion
+         id="flowRegion4352"><rect
+           id="rect4354"
+           width="385.25653"
+           height="65.343864"
+           x="10.890644"
+           y="260.82214"
+           style="font-size:40px;font-style:italic;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light Italic" /></flowRegion><flowPara
+         id="flowPara3084">Columns IDs</flowPara></flowRoot>    <flowRoot
+       xml:space="preserve"
+       id="flowRoot4367"
+       style="font-size:24px;font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light"
+       transform="translate(77.949272,191.90014)"><flowRegion
+         id="flowRegion4369"><rect
+           id="rect4371"
+           width="393.42453"
+           height="88.486488"
+           x="34.033264"
+           y="301.66205"
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr-tb;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light" /></flowRegion><flowPara
+         id="flowPara3073">Metadata are optional.</flowPara></flowRoot>    <flowRoot
+       xml:space="preserve"
+       id="flowRoot4377"
+       style="font-size:40px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       transform="translate(0,308.2677)"><flowRegion
+         id="flowRegion4379"><rect
+           id="rect4381"
+           width="450.6004"
+           height="104.82245"
+           x="70.789185"
+           y="214.5369" /></flowRegion><flowPara
+         id="flowPara4383" /></flowRoot>    <flowRoot
+       transform="translate(77.949272,153.90014)"
+       style="font-size:24px;font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;letter-spacing:0px;word-spacing:0px;writing-mode:lr;text-anchor:start;fill:#555555;fill-opacity:1;stroke:none;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light"
+       id="flowRoot3454"
+       xml:space="preserve"><flowRegion
+         id="flowRegion3456"><rect
+           style="font-size:24px;font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;text-align:start;line-height:125%;writing-mode:lr;text-anchor:start;fill:#555555;fill-opacity:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu Light"
+           y="301.66205"
+           x="34.033264"
+           height="88.486488"
+           width="393.42453"
+           id="rect3458" /></flowRegion><flowPara
+         id="flowPara3071">Main data + columns metadata.</flowPara></flowRoot>  </g>
+</svg>

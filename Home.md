@@ -16,16 +16,18 @@ The main structure that can be store into Cassandre is what we called a “datas
 
 We will refer to the headers as “headers”, "column IDs" or just "columns" the first column containing the rows identifiers will be called “rows IDs” or just "rows" for the rest of this documentation, but keep in mind you can configure your own names to describe properly the content your file. See the [[configuration section|Configuration]] to know how to do that.
 
-One of the most important feature is that you can also add metadata for the genes and experiments. It’s nothing more than another table describing each gene or experiment per line.
+One of the most important feature is that you can also add metadata for the rows and columns. It’s nothing more than another table describing each gene or experiment per line. Metadata are also totally optional.
 
 [[images/AnnotationsExample.png|alt=Example of an annotation spreadsheet]]
 
-In Cassandre, metadata for the genes will be called “Annotations” and those for the experiments will be simply called “Metadata” (how fancy). Again, there is no restriction about the format of those tables, they can contain absolutely anything you want. The only obvious constraint is that the names of the genes and experiments must be the same in both the dataset and its metadata, so pay attention to spelling !
+Metadata for the columns are specific to a dataset, so you will be able to upload a metadata file with dataset file at the same time. However, rows metadata are global so there a specific section of the Cassandre interface to manage them. See the [[Metadata section|Metadata]] for further information.
 
-Here is a fancy figure to sum up :
+You can configure a proper name for the rows metadata in the [[configuration section|Configuration]]. Again, there is no restriction about the format of those tables, they can contain absolutely anything you want. The only obvious constraint is that the names of the rows and columns must be the same in both the dataset and its metadata, so pay attention to spelling !
 
-[[images/DataStructure.png|alt=Schema of the Cassandre main data structure]]
+Here is some fancy figures to sum up :
 
-Don’t forget that annotations and metadata are totally optional.
+[[images/DatasetStructure.png|alt=Schema of the dataset structure]]
 
-This is all there is to know about the Cassandre data triptych !
+[[images/MetadataStructure.png|alt=Schema of the rows metadata structure]]
+
+This is all there is to know about the Cassandre data structure !
