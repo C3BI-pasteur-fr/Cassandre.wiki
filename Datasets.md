@@ -4,9 +4,9 @@ The first thing to do when you start Cassandre is to fill it with data. The “D
 
 ### Add a new dataset
 
-To add a new set of data, go to the “Add a new set” section. The little form allows you to add a file in different formats as displayed beneath the browse button. Then you can modify the name of this set and add a description to help you remember what it is later. Here we choose to upload a TSV file called rpl.txt, rename it in just rpl and add a short description.
+To add a new set of data, click on the “Add a new set” button. The little form allows you to add a file in different formats as displayed beneath the browse button. Then you can modify the name of this set and add a description to help you remember what it is later. Here we choose to upload a TSV file called rpl.txt, rename it in just rpl and add a short description.
 
-[[images/AddSet.png|alt=The form to add a new dataset]]
+[[images/AddDataset.png|alt=The form to add a new dataset]]
 
 Then you have three buttons to handle your file:
 
@@ -20,7 +20,7 @@ After sending the file, if everything went well, a success message will appear a
 
 The “Datasets” list allows you to do everything you need with your datasets.
 
-[[images/SetUploaded.png|alt=When a new dataset is uploaded]]
+[[images/DatasetUploaded.png|alt=When a new dataset is uploaded]]
 
 Let’s make a list of all the buttons, fields and components you can interact with in order to manipulate your datasets the way you want:
 
