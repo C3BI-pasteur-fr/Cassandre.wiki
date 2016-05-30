@@ -10,11 +10,11 @@ Cassandre can be installed on your own computer or a server. You can then use it
 How does it work ?
 ------------------
 
-The main structure that can be store into Cassandre is what we called a “dataset” which is basically a simple table with headers and row identifiers just like the ones you could create with Excel or OpenOffice. Cassandre will always assume that the first line of your file contains your headers and the first column contains your row identifiers.
+The main structure that can be store into Cassandre is what we called a “dataset” which is basically a simple table with headers and row identifiers just like the ones you could create with Excel or OpenOffice. The files you upload can be either a spreadsheet or a [TSV file](https://fr.wikipedia.org/wiki/Tabulation-separated_values). Cassandre will always assume that the first line of your file contains your headers and the first column contains your row identifiers.
 
 [[images/ExcelExample.png|alt=Example of a basic data spreadsheet]]
 
-In most uses cases, headers would be experiment names and row identifiers would be gene names. For this reason we will refer to them as “experiments” and “genes” for the rest of this documentation, but keep in mind that this is not a necessity and you could have any kind of names in those cells to describe your data.
+We will refer to the headers as “headers”, "column IDs" or just "columns" the first column containing the rows identifiers will be called “rows IDs” or just "rows" for the rest of this documentation, but keep in mind you can configure your own names to describe properly the content your file. See the [[configuration section|Configuration]] to know how to do that.
 
 One of the most important feature is that you can also add metadata for the genes and experiments. It’s nothing more than another table describing each gene or experiment per line.
 
