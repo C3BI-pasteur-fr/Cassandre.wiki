@@ -18,7 +18,7 @@ We will refer to the headers as “headers”, "column IDs" or just "columns" th
 
 One of the most important feature is that you can also add metadata for the rows and columns. It’s nothing more than another table describing each gene or experiment per line. Metadata are also totally optional.
 
-[[images/AnnotationsExample.png|alt=Example of an annotation spreadsheet]]
+[[images/RowsMetadataExample.png|alt=Example of an annotation spreadsheet]]
 
 Metadata for the columns are specific to a dataset, so you will be able to upload a metadata file with dataset file at the same time. 
 
