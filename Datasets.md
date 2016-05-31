@@ -14,6 +14,8 @@ Then you have three buttons to handle your file:
 -   **Upload** will send the file to the Cassandre database if everything is OK. Otherwise, an error message may appear.
 -   **Reset** will erase the form properly.
 
+You can also add metadata for the columns of this dataset. Be sure that the first column of this metadata file contains the same names than the headers of your dataset. Keep in mind that this is optional.
+
 After sending the file, if everything went well, a success message will appear and the dataset will be shown in the list above.
 
 ### Manage the datasets list
