@@ -81,3 +81,8 @@ There are few things you can do here :
 -   **Erase the table** to just remove the results from your screen. Only the table is erased, data are **NOT** deleted from Cassandre.
 
 [[images/FilteredResults.png|alt=Example of filtered results]]
+
+
+### Visualisation
+
+Work in progress...
