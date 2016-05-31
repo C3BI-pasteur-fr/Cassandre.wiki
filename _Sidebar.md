@@ -8,6 +8,7 @@
     * [Search columns](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/explore-data#search-columns)
     * [Search rows](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/explore-data#search-rows)
     * [Results table](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/explore-data#results-table)
+    * [Visualisation](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/explore-data#visualisation)
 * [Rows Metadata](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/rows-metadata)
 * [Configuration](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/configuration)
 * [Which license is used ?](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/License)
