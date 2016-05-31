@@ -2,7 +2,7 @@ Once you have uploaded your first sets, time to explore it.
 
 ### Search columns
 
-The tab “Search experiments” will show you a single search bar that do everything. Start to type an experiment name and a list of experiment matching what you are typing will appear.
+The tab “Search columns” will show you a single search bar that do everything. Start to type a column name and a list of columns matching what you are typing will appear.
 
 [[images/SearchColumns.png|alt=The columns tab]]
 
