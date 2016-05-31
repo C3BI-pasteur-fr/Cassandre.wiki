@@ -24,10 +24,10 @@ Metadata for the columns are specific to a dataset, so you will be able to uploa
 
 [[images/DatasetStructure.png|alt=Schema of the dataset structure]]
 
-However, rows metadata are global so there a specific section of the Cassandre interface to manage them. See the [[Metadata section|Metadata]] for further information.
+However, rows metadata are global so there a specific section of the Cassandre interface to manage them. See the [Rows Metadata section](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/rows-metadata) for further information.
 
 [[images/MetadataStructure.png|alt=Schema of the rows metadata structure]]
 
-You can configure a proper name for the rows metadata in the [[configuration section|Configuration]]. Again, there is no restriction about the format of those tables, they can contain absolutely anything you want. The only obvious constraint is that the names of the rows and columns must be the same in both the dataset and its metadata, so pay attention to spelling !
+You can configure a proper name for the rows metadata in the [configuration section](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/configuration). Again, there is no restriction about the format of those tables, they can contain absolutely anything you want. The only obvious constraint is that the names of the rows and columns must be the same in both the dataset and its metadata, so pay attention to spelling !
 
 This is all there is to know about the Cassandre data structure !
