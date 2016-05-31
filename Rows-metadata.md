@@ -6,7 +6,7 @@ To add a new set of metadata for your rows, go to the metadata tab. A small form
 
 [[images/AddRowsMetadata.png|alt=The metadata tab]]
 
--   **Preview** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](#results-table)
+-   **Preview** will display the content of the file, allowing you to check it if you want to. Note that this only displays the content in the browser, the file is **NOT** sent and stored. For more information about the display table, see [the section about the results table.](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/explore-data#results-table)
 -   **Upload** will send the file to the Cassandre database if everything is OK. Otherwise, an error message may appear.
 -   **Reset** will erase the form properly.
 -   **Show metadata** will display all the rows metadata found in the database.
