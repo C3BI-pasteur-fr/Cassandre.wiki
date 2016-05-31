@@ -26,16 +26,19 @@ Let’s make a list of all the buttons, fields and components you can interact w
 
 -   **The Show all button** shows all the datasets that have been previously hidden and the buttons to do or undo it. This is useful to lighten the list when you are no longer interested in a dataset but don’t want to remove it completely.
 -   **The filter bar** allows you to filter the list by entering a dataset name or posted date, even incomplete, in order to reduce the list when there is too many sets.
--   **The check boxes** are used to select a dataset to explore it later in the search sections. Unchecked datasets will be ignored when searching for data. This way you can decide which data you’re interested into without hiding or removing a dataset completely. You can click on the entire line to select a set, not only on the check box. For further information about the role of this selection, see [the section about the experiments search.](#search-experiments)
+-   **The check boxes** are used to select a dataset to explore it later in the search sections. Unchecked datasets will be ignored when searching for data. This way you can decide which data you’re interested into without hiding or removing a dataset completely. You can click on the entire line to select a set, not only on the check box. For further information about the role of this selection, see [the section about the columns search.](#search-columns)
 -   **Name** correspond to the name of the dataset.
 -   **The description** you provided before the upload can be seen if you leave your cursor on the dataset line for a second.
 -   **Posted date** is the date of insertion of this dataset into Cassandre. This is generated automatically and cannot be changed.
+-   **The columns button** will display the list of headers in this dataset with their metadata if there is any.
+-   **The rows button** will display the list of rows IDs in this dataset and their corresponding metadata if there is any.
+-   **The data button** will display the entire dataset.
 -   **The edit button** opens a little form to easily modify your dataset name and description.
 -   **The remove button** will delete a dataset from Cassandre. A message will ask you to confirm before deleting everything. This is not recoverable so be sure of what you do.
 
 ### Database information
 
-This panel shows you some statistics about your datasets such as the number of sets and the total number of different genes and experiments in those sets. It also indicates how much of sets, genes and experiments are currently selected based on what is checked in the datasets list.
+This panel shows you some statistics about your datasets such as the number of sets and the total number of different rows and columns in those sets. It also indicates how much of sets, rows and columns are currently selected based on what is checked in the datasets list.
 
 [[images/StatsPanel.png|alt=The statistics information panel]]
 
