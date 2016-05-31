@@ -47,7 +47,7 @@ As you can see the display is a bit different than the columns list. You have th
 
 -   **ID** is the row identifier.
 -   **Datasets** shows the number of datasets in which this row ID appear. You can get the list of datasets by putting your cursor on the number.
--   **Metadata** contains all the metadata for this row ID if there is any. To know how to upload metadata for your rows, see the [[Rows metadata section|RowsMetadata]].
+-   **Metadata** contains all the metadata for this row ID if there is any. To know how to upload metadata for your rows, see the [Rows metadata section](https://github.com/C3BI-pasteur-fr/Cassandre/wiki/rows-metadata).
 
 Once the selection you made interests you, press enter or click on the select button to store the list of rows on the side menu. The name of the list will be the criteria you entered in the search bar. If you click on it, you will retrieve the rows you selected.
 
